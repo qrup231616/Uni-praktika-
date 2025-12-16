@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="h">
+       0
+    </h1>
+    <input id="n1" type="number">
+    <input id="n2" type="number">
+     <button onclick="f5()" style="height: 100; width: 50; background-color: rgb(48, 115, 160);"> hide </button>
+    <button onclick="f1()" style="height: 100; width: 50; background-color: green;"> + </button>
+     <button onclick="f2()" style="height: 100; width: 50; background-color: green;"> - </button>
+      <button onclick="f3()" style="height: 100; width: 50; background-color: green;"> * </button>
+       <button onclick="f4()" style="height: 100; width: 50; background-color: green;"> / </button>
+    <script> let n1=Number( document.getElementById('h').innerHTML);
+            function f5(){
+                let a=document.getElementById('h');
+                a.style.display='none'
+            }
+        function f1(){
+            let n2=Number( document.getElementById('n2').value);
+                let myFunction=(a,b)=>a+b;
+     document.getElementById('h').innerHTML=  myFunction(n1,n2);
+      console.log(n1);
+     console.log(n2);
+     console.log(myFunction(n1,n2));
+
+        }
+         function f4(){
+                let myFunction=(a,b)=>a/b;
+            let n1=Number( document.getElementById('h').innerHTML);
+            let n2=Number( document.getElementById('n2').value);
+      
+           Number(  document.getElementById('h').innerHTML)+=  myFunction(n1,n2);
+        }
+         function f2(){
+                let myFunction=(a,b)=>a-b;
+            let n1=Number( document.getElementById('h').innerHTML);
+            let n2=Number( document.getElementById('n2').value);
+      
+           Number(  document.getElementById('h').innerHTML)+=  myFunction(n1,n2);
+        }
+         function f3(){
+                let myFunction=(a,b)=>a*b;
+            let n1=Number( document.getElementById('h').innerHTML);
+            let n2=Number( document.getElementById('n2').value);
+      
+          Number(   document.getElementById('h').innerHTML)+=  myFunction(n1,n2);
+        }
+      
+
+
+    </script>
+</body>
+</html>

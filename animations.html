@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @keyframes myAnimation {
+ 0%   {background-color:red; left:0px; top:0px;}
+  25%  {background-color:yellow; left:200px; top:0px;}
+  50%  {background-color:blue; left:200px; top:200px;}
+  75%  {background-color:green; left:0px; top:200px;}
+  100% {background-color:red; left:0px; top:0px;}
+}
+#div1 {animation-timing-function: linear;border: 2px black solid;}
+#div2 {animation-timing-function: ease;border: 2px black solid;}
+#div3 {animation-timing-function: ease-in;border: 2px black solid;}
+#div4 {animation-timing-function: ease-out;border: 2px black solid;}
+#div5 {animation-timing-function: ease-in-out;border: 2px black solid;}
+/* The element to apply the animation to */
+div {
+  width: 600px;
+  height: 100px;
+  background-color: red;
+  animation-name: myAnimation;
+  animation-duration: 10s;
+  position: relative;
+  
+}
+
+h1{
+    animation-name: myAnimation;
+    background-color: red;
+    animation-duration: 4s;
+
+}
+    </style>
+</head>
+<body>
+    <div id="div1"></div>
+    <div id="div2"></div>
+    <div id="div3"></div>
+    <div id="div4"></div>
+    <div id="div5"></div>
+    <div></div>
+    <!-- <h1>Azerbaycan Universiteti</h1> -->
+</body>
+</html>

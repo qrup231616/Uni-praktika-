@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+           
+        }
+        button{
+            height: 40px;
+            width: 40px;
+            margin: 2px;
+        }
+    </style>
+</head>
+<body >
+  <img id="i" height="200px" width="200px" src="https://hips.hearstapps.com/hmg-prod/images/ginger-maine-coon-kitten-running-on-lawn-in-royalty-free-image-1719608142.jpg?crop=1xw:0.84415xh;0,0.185xh" alt="">
+ <br> <button onclick="f(1)"> volvo </button>
+  <button onclick="f(2)"> toyota </button>
+  <button onclick="f(3)"> bmw </button> <br>
+  <h1 id="h"> test </h1>
+
+    <h1>December</h1>
+    <button onclick="b(1)"> 1 </button>
+    <button onclick="b(2)"> 2 </button>
+    <button onclick="b(3)"> 3 </button>
+    <button onclick="b(4)"> 4 </button>
+    <button onclick="b(5)"> 5 </button>
+    <button onclick="b(6)"> 6 </button>
+    <button onclick="b(7)"> 7 </button><br>
+    <button onclick="b(1)"> 8 </button>
+    <button onclick="b(2)"> 9 </button>
+    <button onclick="b(3)"> 10 </button>
+    <button onclick="b(4)"> 11 </button>
+    <button onclick="b(5)"> 12 </button>
+    <button onclick="b(6)"> 13 </button>
+    <button onclick="b(7)"> 14 </button><br>
+    <button onclick="b(1)"> 15 </button>
+    <button onclick="b(2)"> 16 </button>
+    <button onclick="b(3)"> 17 </button>
+    <button onclick="b(4)"> 18 </button>
+    <button onclick="b(5)"> 19 </button>
+    <button onclick="b(6)"> 20 </button>
+    <button onclick="b(7)"> 21 </button><br>
+    <button onclick="b(1)"> 22 </button>
+    <button onclick="b(2)"> 23 </button>
+    <button onclick="b(3)"> 24 </button>
+    <button onclick="b(4)"> 25 </button>
+    <button onclick="b(5)"> 26 </button>
+    <button onclick="b(6)"> 27 </button>
+    <button onclick="b(7)"> 28 </button><br>
+    <button onclick="b(1)"> 29 </button>
+    <button onclick="b(2)"> 30</button>
+    <button onclick="b(3)"> 31 </button>
+    <script>
+        const cars=[
+            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ91X3QvPM8wtG7pIphnzzO8kPrk8fW6JBliGDSqg5uVSOXww-Sppv7nb2dlt0NCmzBVniR-91UYAIQfnoQ6pkb-qbjL9l-71WxpZA2zO2k&s=10",
+"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRYvsgIZle1vjXMgstRTFYdcu-higsLN8QdMh5Mc0dkXN_D_s6yPZUEUJZP2yFGyB7v91IXeV_bF6df9VpiRioBhGWco6_CtAuLIQy_p145A&s=10",
+"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ30vrI9SiYIg9Ym82jSm3BgX3ya794AHrW3tewbx6E3Rn4WwhgI6z75eq8m1l1ZtVwLTQU__LLLpLIKEysjCmlt3RTyYzdsF3Q8FMpueN9_g&s=10"
+        
+        ]
+       function f(a){
+if (a==1){
+document.getElementById('i').src=cars[0];
+}
+else if(a==2){
+    document.getElementById('i').src=cars[1];
+} 
+else{
+document.getElementById('i').src=cars[2];
+}
+}
+let day=1;
+function b(a){
+  
+    day=a;
+    var a= document.getElementById('h');
+    switch(day){
+        case 1:
+   a.innerHTML="Monday";
+   break;
+   case 2:
+   a.innerHTML="Tuesday";
+   break;
+   case 3:
+   a.innerHTML="Wednesday";
+   break;
+   case 4:
+   a.innerHTML="Thirsday";
+   break;
+   case 5:
+   a.innerHTML="Friday";
+   break;
+   case 6:
+   a.innerHTML="Saturday";
+   break;
+   case 7:
+   a.innerHTML="Sunday";
+   break;
+
+    }
+    
+}
+for (var i=3;i<34;i++){
+    
+console.log( document.getElementsByTagName('button')[i].innerText);
+}
+
+    </script>
+</body>
+</html>
